@@ -132,6 +132,16 @@ Internship and training projects built with Python, Scikit-learn, Pandas and Gra
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/anjalisaini89/anjalisaini89/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+
+</div>
+
+---
+
 ## 🌱 Currently Learning
 
 Deep Learning & Transformers · Generative AI & RAG · System Design · Docker & CI/CD
